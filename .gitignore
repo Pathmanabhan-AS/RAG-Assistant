@@ -1,5 +1,6 @@
 .env
 .venv
+venv
 uploads
 chroma_db
 __pycache__
